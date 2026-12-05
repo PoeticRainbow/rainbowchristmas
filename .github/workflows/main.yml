@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Cache
-      uses: actions/cache@6
+      uses: actions/cache@v6
       with:
         path: |
           ~/.gradle/loom-cache
