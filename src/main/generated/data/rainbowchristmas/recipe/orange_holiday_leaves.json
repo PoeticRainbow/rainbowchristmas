@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "holiday_leaves",
+  "key": {
+    "#": "#minecraft:leaves",
+    "X": "minecraft:orange_dye"
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "rainbowchristmas:orange_holiday_leaves"
+  }
+}

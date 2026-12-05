@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "#minecraft:leaves",
+    "X": "minecraft:sweet_berries"
+  },
+  "pattern": [
+    "#X#",
+    "# #",
+    "###"
+  ],
+  "result": {
+    "id": "rainbowchristmas:wreath"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "#minecraft:stone_tool_materials",
+    "$": "minecraft:redstone",
+    "%": "minecraft:shears"
+  },
+  "pattern": [
+    "#$#",
+    "#%#",
+    "#$#"
+  ],
+  "result": {
+    "id": "rainbowchristmas:shredder"
+  }
+}
